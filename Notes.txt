@@ -1,0 +1,62 @@
+Create application in PythonApps folder.
+
+Create a virtual environment in PythonApps folder.Activate the virtual environment.
+
+Create a requirements.txt file in PythonApps folder.
+
+Install flask in the virtual environment.
+
+Create a .gitignore file in PythonApps folder.
+
+Create a git repository in PythonApps folder.
+
+Push the application to the git repository.
+
+Create industry standard project structure in PythonApps folder.
+
+I want to create a python web application with frontend and backend. 
+Frontend should be created using html, css, js and bootstrap.
+Backend should be created using python and flask.
+Frontend and backend should be connected using flask.
+Frontend should have a login page, registration page, dashboard page and logout page.
+Backend should have a database to store user information.
+Backend should have a user authentication system to authenticate users.
+Backend should have a user authorization system to authorize users.
+Backend should have a user session management system to manage user sessions.
+Frontend should have a user interface to interact with the backend.
+Frontend login page should have a username and password field.
+Frontend registration page should have a username, password and email field.
+Frontend dashboard page should have a user information and logout button.
+Frontend logout page should have a logout button.
+Backend should have a user authentication system to authenticate users.
+Backend should have a user authorization system to authorize users.
+Backend should have a user session management system to manage user sessions.
+Backend should have a user session timeout system to timeout user sessions.
+
+Create test cases for the application.
+
+Deploy the application on a web server.
+
+Monitor the application for any errors or issues.
+
+Update the application as per the requirements.
+
+Document the application.
+
+Create README.md file for the application.
+
+Create a git repository for the application.
+
+Push the application to the git repository. 
+
+Create requirements.txt file for the application.
+
+Create virtual environment for the application.
+
+Create a .gitignore file for the application.   
+
+Create a project structure for the application.
+
+Create a database for the application.
+
+
