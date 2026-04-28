@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="text-center mt-5">
+    <h1 class="display-4 text-primary mb-3">Welcome to PythonApp</h1>
+    <p class="lead text-muted mb-4">A complete full-stack web application built with Flask and Bootstrap.</p>
+    <hr class="my-4">
+    <p>Get started by creating an account or logging into your existing account.</p>
+    <div class="mt-4">
+        <a class="btn btn-primary btn-lg me-2" href="{{ url_for('register') }}" role="button">Register</a>
+        <a class="btn btn-outline-secondary btn-lg" href="{{ url_for('login') }}" role="button">Login</a>
+    </div>
+</div>
+{% endblock %}
